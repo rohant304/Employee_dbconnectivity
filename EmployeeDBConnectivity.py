@@ -39,7 +39,7 @@ class Employee:
         self.conn.commit()
         print("Data deleted Succesfully")
         
-    def close_connectivity(self):
+    def close_connection(self):
         self.coon.close()
         print("connection is closed")
         
